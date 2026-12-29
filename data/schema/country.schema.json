@@ -73,7 +73,7 @@
         "numberOnInvoices": { "type": "boolean" },
         "arRequiredForForeignSellers": {
           "type": ["boolean", "null"],
-          "description": "Authorised representative required for sellers without local establishment; null = unverified"
+          "description": "General AR requirement for sellers without local establishment, subject to Regulation (EU) 2026/2859 and national exceptions; null = unverified"
         },
         "registrationCostEur": { "type": ["number", "null"] },
         "notes": { "type": "string" },

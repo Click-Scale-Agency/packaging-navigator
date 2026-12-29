@@ -274,6 +274,8 @@ export const timeline: TimelineEntry[] = (regulation.timeline as CanonicalTimeli
 );
 
 /** Canonical PPWR application date (ISO), single source for UI copy. */
+export const arSuspension = regulation.arSuspension;
+
 export const regulationApplies: string = (regulation as { regulation: { applies: string } })
   .regulation.applies;
 

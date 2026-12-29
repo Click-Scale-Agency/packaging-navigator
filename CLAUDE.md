@@ -12,7 +12,7 @@ Open-source knowledge hub + EPR fee calculator for the **EU Packaging and Packag
 
 ## Core domain facts (do not re-research, see docs/research-log.md for sources)
 
-1. PPWR applies directly in all 27 member states from 2026-08-12. No general SME exemption. EU-level relief for micro/small enterprises (Environmental Omnibus) was discussed but NOT in force as of Aug 2026 — assume obligations apply.
+1. PPWR applies directly in all 27 member states from 2026-08-12. No general SME exemption. Regulation (EU) 2026/2859 is in force from 2026-12-26 until 2032-01-01: temporary Art. 45(3) suspension for qualifying EU producers below 1,000 kg per calendar year per destination Member State. Other EPR obligations remain; see data/regulation.json. National exceptions and non-EU requirements must be verified.
 2. EPR is national: register in EVERY member state where packaging is first made available. No single EU registration. Most countries have a 0 kg threshold.
 3. **Register ≠ PRO.** The register is the state's producer list (issues the number marketplaces check). The PRO (producer responsibility organisation / scheme) collects fees and recycles. Most markets require BOTH.
 4. PPWR scope is defined by FUNCTION (Art. 2 + Art. 3 + Annex I), not by customs codes. Categories: sales (primary), grouped (secondary), transport (tertiary, incl. e-commerce packaging as defined subset), service, reusable, primary-production packaging. Labels, caps, tape, void fill all count separately.

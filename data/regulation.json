@@ -15,13 +15,17 @@
       "eurLex": "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
       "ecGuidance": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=intcom%3AC%282026%293702",
       "ecFaq": "https://environment.ec.europa.eu/publications/faq-packaging-and-packaging-waste-regulation-ppwr_en",
-      "euPublications": "https://op.europa.eu/en/publications"
+      "euPublications": "https://op.europa.eu/en/publications",
+      "arSuspension": "https://eur-lex.europa.eu/eli/reg/2026/2859/oj"
     }
   },
   "timeline": [
     {
       "date": "2025-02-11",
-      "title": { "lv": "Regula stājas spēkā", "en": "Regulation enters into force" },
+      "title": {
+        "lv": "Regula stājas spēkā",
+        "en": "Regulation enters into force"
+      },
       "summary": {
         "lv": "PPWR stājas spēkā 20 dienas pēc publicēšanas Oficiālajā Vēstnesī.",
         "en": "PPWR enters into force 20 days after publication in the Official Journal."
@@ -29,10 +33,24 @@
     },
     {
       "date": "2026-08-12",
-      "title": { "lv": "Regulu sāk piemērot", "en": "Regulation applies" },
+      "title": {
+        "lv": "Regulu sāk piemērot",
+        "en": "Regulation applies"
+      },
       "summary": {
         "lv": "EPR reģistrācija katrā dalībvalstī, atbilstības deklarācija, pilnvarotais pārstāvis, PFAS limiti pārtikas iepakojumam. Iepakojuma minimizācijas princips (24. p.) — iepakojumu samazina līdz nepieciešamajam. UZMANĪBU: 50% maksimālais tukšās telpas ierobežojums grupētajam/transporta/e-komercijas iepakojumam iestājas tikai no 2030-01-01, nevis tagad.",
         "en": "EPR registration in every member state, declaration of conformity, authorised representative, PFAS limits for food-contact packaging. Packaging minimisation principle (Art. 24) applies. NOTE: the 50% maximum empty-space ratio for grouped/transport/e-commerce packaging applies only from 2030-01-01, not now."
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "title": {
+        "lv": "Pilnvarotā pārstāvja prasības pagaidu apturēšana",
+        "en": "Temporary suspension of authorised representative requirement"
+      },
+      "summary": {
+        "lv": "Regula (ES) 2026/2859: līdz 2032-01-01 PPWR 45. panta 3. punktu nepiemēro atbilstošiem ES ražotājiem (3. panta 1. punkta 15. apakšpunkta c) vai d)), kas konkrētā citā dalībvalstī kalendārajā gadā dara pieejamu mazāk par 1 000 kg iepakojuma. Reģistrācija, piemērojamā EPR dalība un ziņošana paliek spēkā. Dalībvalstis var noteikt papildu mikroizņēmumu; pārkāpumu gadījumā iestāde var prasīt pārstāvi.",
+        "en": "Regulation (EU) 2026/2859 suspends Article 45(3) until 1 January 2032 for qualifying EU-established producers under Article 3(1)(15)(c) or (d) making less than 1,000 kg of packaging available in a calendar year in each other Member State. Registration, applicable EPR contributions and reporting remain. Member States may extend relief to microenterprises; authorities may require a representative in cases of non-compliance."
       }
     },
     {
@@ -48,7 +66,10 @@
     },
     {
       "date": "2028-08-12",
-      "title": { "lv": "Harmonizētais marķējums", "en": "Harmonised labelling" },
+      "title": {
+        "lv": "Harmonizētais marķējums",
+        "en": "Harmonised labelling"
+      },
       "summary": {
         "lv": "Vienots ES iepakojuma marķējums šķirošanai.",
         "en": "Harmonised EU packaging labelling for sorting."
@@ -66,7 +87,7 @@
       }
     }
   ],
-  "notes": "Environmental Omnibus (COM(2025) 982) relief for micro/small enterprises and the AR suspension were NOT in force as of 2026-08-16 — assume obligations apply. Official EC interpretation documents: Commission Notice C(2026) 3702 final of 05.06.2026 (guidance document for Regulation (EU) 2025/40) and the PPWR FAQ, 2nd edition published early August 2026 (20 chapters, incl. new enforcement chapter; clarifies i.a. that non-compliant packaging is not automatically banned from 12.08.2026 — corrective action first — and that pre-12.08.2026 stocks need not be destroyed or relabelled). CORRECTION 2026-08-17: the empty-space ratio (Art. 24) is 50% (not 40%) and applies from 2030-01-01 (or 3 years after the empty-space calculation implementing act, whichever is later; Commission to adopt the method by 2028-02-12) — the minimisation principle itself applies from 12.08.2026. Verify exact Art. 24 wording against the EUR-Lex consolidated text before further edits. EPR from the official FAQ (2nd ed., ch. XVIII–XX, read 2026-08-18): (a) national producer registers are set up 18 months after the Art. 44(14) registration/reporting-format implementing act (due 02.2026), and under the new harmonised rules producers report by June for each full preceding calendar year — the FIRST harmonised report is due 1 June 2030; (b) no general micro-enterprise EPR exemption, but producers making <10 t/year available in a Member State get reduced reporting obligations, and a micro-enterprise manufacturer that is also the producer is exempt when its packaging-material supplier is established in the same Member State; (c) online platforms may, on a written mandate, pay a producer's EPR fees (Art. 45(4)), but EPR registration and reporting stay with the producer / its PRO / authorised representative unless the platform is appointed as authorised representative; platforms must verify a seller's EPR registration before allowing sales (Art. 45(6), DSA); (d) eco-modulation of EPR fees is harmonised on the Art. 6 recyclability grades.",
+  "notes": "UPDATE 2026-12-29: Regulation (EU) 2026/2859, effective 2026-12-26, temporarily suspends Article 45(3) for qualifying EU-established producers under Article 3(1)(15)(c) or (d) below 1,000 kg per destination Member State per calendar year until 2032-01-01 (exclusive). Member States may extend relief to proven microenterprises; competent authorities may still require an AR in cases of noncompliance. Other EPR obligations are unchanged. Non-EU producers are not covered by this suspension; check the destination rules. Official EC interpretation documents: Commission Notice C(2026) 3702 final of 05.06.2026 (guidance document for Regulation (EU) 2025/40) and the PPWR FAQ, 2nd edition published early August 2026 (20 chapters, incl. new enforcement chapter; clarifies i.a. that non-compliant packaging is not automatically banned from 12.08.2026 — corrective action first — and that pre-12.08.2026 stocks need not be destroyed or relabelled). CORRECTION 2026-08-17: the empty-space ratio (Art. 24) is 50% (not 40%) and applies from 2030-01-01 (or 3 years after the empty-space calculation implementing act, whichever is later; Commission to adopt the method by 2028-02-12) — the minimisation principle itself applies from 12.08.2026. Verify exact Art. 24 wording against the EUR-Lex consolidated text before further edits. EPR from the official FAQ (2nd ed., ch. XVIII–XX, read 2026-08-18): (a) national producer registers are set up 18 months after the Art. 44(14) registration/reporting-format implementing act (due 02.2026), and under the new harmonised rules producers report by June for each full preceding calendar year — the FIRST harmonised report is due 1 June 2030; (b) no general micro-enterprise EPR exemption, but producers making <10 t/year available in a Member State get reduced reporting obligations, and a micro-enterprise manufacturer that is also the producer is exempt when its packaging-material supplier is established in the same Member State; (c) online platforms may, on a written mandate, pay a producer's EPR fees (Art. 45(4)), but EPR registration and reporting stay with the producer / its PRO / authorised representative unless the platform is appointed as authorised representative; platforms must verify a seller's EPR registration before allowing sales (Art. 45(6), DSA); (d) eco-modulation of EPR fees is harmonised on the Art. 6 recyclability grades.",
   "sources": [
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
@@ -85,7 +106,26 @@
       "title": "European Commission (DG ENV, Unit B.1) — Packaging and Packaging Waste Regulation (PPWR) Frequently Asked Questions, 2nd edition, guide book (manuscript March 2026, updated August 2026; Publications Office cat. KH-01-26-068-EN-N; CC BY 4.0) — 69 pp., 20 chapters",
       "checkedAt": "2026-08-18",
       "official": true
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/reg/2026/2859/oj",
+      "title": "Regulation (EU) 2026/2859 — Article 1, authorised representative suspension",
+      "checkedAt": "2026-12-29",
+      "official": true
+    },
+    {
+      "url": "https://environment.ec.europa.eu/news/suspension-authorised-representative-requirement-under-packaging-rules-published-official-journal-2026-12-23_en",
+      "title": "European Commission — suspension of authorised representative requirement (23.12.2026)",
+      "checkedAt": "2026-12-29",
+      "official": true
     }
   ],
-  "lastReviewed": "2026-08-18"
+  "lastReviewed": "2026-08-18",
+  "arSuspension": {
+    "effectiveFrom": "2026-12-26",
+    "untilExclusive": "2032-01-01",
+    "annualMarketKgExclusive": 1000,
+    "sourceUrl": "https://eur-lex.europa.eu/eli/reg/2026/2859/oj",
+    "checkedAt": "2026-12-29"
+  }
 }

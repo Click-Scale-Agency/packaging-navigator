@@ -22,3 +22,5 @@ jobs:
         run: npm install --no-save --no-package-lock ajv ajv-formats
       - name: Validate data against schema + project rules
         run: node scripts/validate-data.mjs
+      - name: Test authorised representative eligibility
+        run: node --experimental-strip-types scripts/test-representative.ts

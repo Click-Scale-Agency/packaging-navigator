@@ -6,7 +6,7 @@
     "native": "Deutschland"
   },
   "competentAuthority": "Zentrale Stelle Verpackungsregister (ZSVR); UBA",
-  "legalBasis": "VerpackG; no 12.08.2026 VerpackDG (PPWR pielāgošanas akts)",
+  "legalBasis": "VerpackG; no 12.08.2026 VerpackDG (PPWR pielāgošanas akts); Regula (ES) 2026/2859",
   "register": {
     "exists": true,
     "name": "LUCID Verpackungsregister",
@@ -16,7 +16,14 @@
     "numberOnInvoices": false,
     "arRequiredForForeignSellers": true,
     "registrationCostEur": 0,
-    "notes": "Reģistrācija ir bez maksas un veicama tieši LUCID; tas paliek ražotāja personisks pienākums. JAUNS no 12.08.2026 (PPWR + VerpackDG): ārvalstu uzņēmumiem bez filiāles Vācijā, kas pārdod iepakojumu vai iepakotus produktus tieši gala patērētājiem Vācijā, OBLIGĀTI jāieceļ pilnvarotais pārstāvis un jāievada tas LUCID pirms pirmās piegādes (ZSVR zināšanu bāze, iegūts 2026-08-16). LUCID numurs jāievada Amazon/eBay pārdevēja kontos."
+    "notes": "Reģistrācija ir bez maksas un veicama tieši LUCID; tas paliek ražotāja personisks pienākums. No 26.12.2026 līdz 01.01.2032 pilnvarotā pārstāvja prasība ir apturēta atbilstošiem citā ES dalībvalstī reģistrētiem ražotājiem, kas Vācijā kalendārajā gadā pirmoreiz dara pieejamu mazāk par 1 000 kg iepakojuma (ieskaitot iepakojumu, kam nav vajadzīga dalība sistēmā). Pārējiem ārvalstu tiešajiem pārdevējiem, tostarp ārpus ES reģistrētiem, prasība saglabājas. Var iecelt pārstāvi brīvprātīgi; reģistrācija, piemērojamā sistēmas dalība un ziņošana paliek spēkā. LUCID numurs jāievada Amazon/eBay pārdevēja kontos.",
+    "arProvenance": {
+      "status": "official",
+      "sourceUrl": "https://www.verpackungsregister.org/en/knowledge-bases/authorising-a-representative",
+      "checkedAt": "2026-12-29",
+      "validFrom": "2026-12-26",
+      "note": "Pamatprasība ar Regulas (ES) 2026/2859 pagaidu apturēšanu atbilstošiem ES ražotājiem; nav vispārēja atbrīvojuma no EPR."
+    }
   },
   "pro": {
     "membershipRequired": true,
@@ -67,8 +74,8 @@
     },
     {
       "url": "https://www.verpackungsregister.org/en/knowledge-bases/authorising-a-representative",
-      "title": "ZSVR zināšanu bāze — pilnvarotais pārstāvis obligāts ārvalstu pārdevējiem no 12.08.2026",
-      "checkedAt": "2026-08-16",
+      "title": "ZSVR — pārstāvja prasība un vienas tonnas izņēmums no 26.12.2026",
+      "checkedAt": "2026-12-29",
       "official": true
     },
     {
@@ -81,6 +88,12 @@
       "url": "https://www.lizenzero.de/verpackungsmengen-kalkulator/",
       "title": "Lizenzero publiskais iepakojuma apjoma kalkulators",
       "checkedAt": "2026-08-16",
+      "official": true
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/reg/2026/2859/oj",
+      "title": "Regula (ES) 2026/2859 — 45. panta 3. punkta pagaidu apturēšana",
+      "checkedAt": "2026-12-29",
       "official": true
     }
   ],

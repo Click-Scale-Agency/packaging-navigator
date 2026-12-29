@@ -134,7 +134,7 @@ export const lv = {
     breakdownReg: "reģistrācija",
     plusAr: "+ pārstāvis",
     plusArTitle:
-      "Vajadzīgs vietējais pilnvarotais pārstāvis (PPWR 45. pants) — tā ir atsevišķa un mainīga maksa, kas nav iekļauta aprēķinātajā daļā.",
+      "Var būt vajadzīgs vietējais pilnvarotais pārstāvis. No 26.12.2026 atbilstošiem ES ražotājiem zem 1 000 kg katrā citā dalībvalstī gadā prasība uz laiku apturēta; pārbaudi, vai tā attiecas uz tevi.",
     fromPrefix: "no",
     altRateChip: "alternatīvā likme",
     altRateTitle: (name: string, when: string) => `${name}. ${when}`,
@@ -159,7 +159,7 @@ export const lv = {
       `Iespējams papildu nodoklis (${names}) — tas, vai tas attiecas, atkarīgs no darījuma un iepakojuma, tāpēc summai to automātiski nepieskaitām. Jāpārbauda.`,
     arFeeLabel: "Pārstāvja gada maksa (aplēse, €/valstī)",
     arFeeHint:
-      "Netiek pieskaitīta automātiski. Pārbaudi, kurās valstīs šis pienākums attiecas uz tavu uzņēmumu, un atzīmē tās sarakstā.",
+      "Netiek pieskaitīta automātiski. Līdz 01.01.2032 atbilstošiem ES ražotājiem zem 1 000 kg katrā citā dalībvalstī kalendārajā gadā PPWR 45. panta 3. punkta prasība ir apturēta. Kopējais aprēķina svars nav katras valsts apjoms; pārbaudi katru valsti rīcības ceļvedī un atzīmē tikai tās, uz kurām pienākums attiecas.",
     safeTotal: "Aprēķinātā daļa (PRO + reģistrācija)",
     estTotalLabel: "Iespējamās pilnvarotā pārstāvja izmaksas",
     estCountriesNote: (n: number) =>
@@ -246,7 +246,26 @@ export const lv = {
       "Šajā valstī nav atsevišķa valsts reģistra — reģistrāciju un uzskaiti kārto apsaimniekotājs (PRO) vai tā tiek noteikta līgumā.",
     taskAr: "Iecel vietējo pilnvaroto pārstāvi (PPWR 45. pants)",
     taskArDetail:
-      "Ārvalstu tālpārdevējam bez vietējās pārstāvniecības tas ir obligāti katrā galamērķa valstī no 2026. gada 12. augusta.",
+      "Norādītajā situācijā vispārējā apturēšana neattiecas. Pārbaudi konkrētās valsts kārtību un iespējamos individuālos izņēmumus.",
+    taskArSuspended: "PPWR 45. panta 3. punkta prasība ir apturēta (pilnvarotais pārstāvis)",
+    taskArSuspendedDetail:
+      "Regula (ES) 2026/2859: no 26.12.2026 līdz 01.01.2032, ja atbilstošs ES ražotājs šajā citā dalībvalstī kalendārajā gadā dara pieejamu mazāk par 1 000 kg iepakojuma. Reģistrācija, piemērojamā EPR dalība un ziņošana joprojām jānodrošina. Pārbaudi valsts kārtību; iestāde var prasīt pārstāvi pārkāpumu gadījumā.",
+    taskArCheck: "Pārbaudi, vai jāieceļ pilnvarotais pārstāvis (PPWR 45. pants)",
+    taskArCheckDetail:
+      "Atbilstošiem ES ražotājiem līdz 01.01.2032 prasība apturēta zem 1 000 kg konkrētajā citā dalībvalstī kalendārajā gadā. Tieši 1 000 kg nav zem sliekšņa; valstis var paredzēt papildu mikroizņēmumu. Ārpus ES reģistrētiem apturēšana neattiecas. Ja dati nav zināmi, pārbaudi valsts kārtību, nevis pieņem atbrīvojumu.",
+    taskArInputs: (establishment: string, kg: string) =>
+      `Uzņēmuma reģistrācijas valsts: ${establishment === "outside-eu" ? "ārpus ES" : establishment || "nav zināma"}; iepakojuma apjoms šajā tirgū: ${kg.trim() ? `${kg} kg (ievadīts)` : "nav zināms"}.`,
+    arStepLabel: "5. solis",
+    arStepTitle: "Vai vajadzīgs pilnvarotais pārstāvis?",
+    arStepHint:
+      "Pagaidu izņēmums no 26.12.2026 līdz 01.01.2032 attiecas uz ES ražotājiem zem 1 000 kg pa galamērķa valstīm. Ievadi tieši kalendārā gada apjomu katrā valstī, ieskaitot iepakoto preču iepakojumu un iepakojumu, kam nav vajadzīga sistēmas dalība. Neizmanto iepriekš aprēķināto kopējo svaru, ja tas nav šīs valsts faktiskais kopapjoms. Nezināmu apjomu atstāj tukšu.",
+    arEstablishment: "Kur uzņēmums ir dibināts?",
+    arOutsideEu: "Ārpus ES",
+    arUnknown: "Nav zināms",
+    arRoleConfirm:
+      "Apstiprinu, ka esmu ražotājs EPR izpratnē, kas bez vietējās pārstāvniecības tieši gala lietotājiem pirmoreiz dara pieejamu iepakojumu vai iepakotas preces citā valstī (PPWR 3. panta 1. punkta 15. apakšpunkta c) vai d) attiecīgajā ES scenārijā).",
+    arMarketKg: (name: string) => `${name}: iepakojums kalendārajā gadā (kg)`,
+    arLawLink: "Regula (ES) 2026/2859 (EUR-Lex)",
     taskPro: (names: string) => `Slēdz līgumu ar apsaimniekotāju (PRO): ${names}`,
     taskProMandatory: "Dalība apsaimniekotāja shēmā šajā valstī ir obligāta.",
     taskProOptional:
@@ -375,8 +394,9 @@ export const lv = {
     registrationCost: "Reģistrācijas maksa",
     annualMinFee: "Minimālā gada maksa",
     arRequired: "Vajadzīgs pilnvarotais pārstāvis",
+    arConditional: "nosacīti",
     arHint:
-      "Ārvalstu tālpārdevējam bez vietējās pārstāvniecības ir jāieceļ vietējais pilnvarotais pārstāvis (PPWR 45. pants).",
+      "No 26.12.2026 līdz 01.01.2032 PPWR 45. panta 3. punkta prasība ir apturēta atbilstošiem ES ražotājiem, kas konkrētajā citā dalībvalstī kalendārajā gadā dara pieejamu mazāk par 1 000 kg iepakojuma. Ārpus ES reģistrētiem apturēšana neattiecas. Pārbaudi valsts kārtību un iespējamu mikroizņēmumu. Reģistrācija, piemērojamā EPR dalība un ziņošana saglabājas.",
     numberOnInvoices: "Numurs jānorāda uz rēķiniem",
     deMinimis: "Slieksnis (de-minimis)",
     free: "bez maksas (€0)",
@@ -458,7 +478,7 @@ export const lv = {
           },
           {
             q: "Kas ir pilnvarotais pārstāvis un kad tas ir vajadzīgs?",
-            a: "Tas ir vietējais uzņēmums vai persona attiecīgajā valstī, kas uzņemas tavus EPR pienākumus (PPWR 45. pants). To parasti prasa no ārvalstu tālpārdevēja, kuram šajā valstī nav juridiskas klātbūtnes. Maksa ir atsevišķa no PRO maksas, un tā stipri atšķiras starp pakalpojumu sniedzējiem, tāpēc kalkulators to nepieskaita automātiski — to atzīmē pats.",
+            a: "Tas ir vietējais uzņēmums vai persona attiecīgajā valstī, kas uzņemas tavus EPR pienākumus (PPWR 45. pants). Pamatprasība attiecas uz ārvalstu tālpārdevējiem, bet no 26.12.2026 līdz 01.01.2032 Regula (ES) 2026/2859 to aptur atbilstošiem ES ražotājiem zem 1 000 kg iepakojuma katrā citā dalībvalstī kalendārajā gadā. Citi EPR pienākumi paliek spēkā; ārpus ES reģistrētiem šī apturēšana neattiecas. Maksa ir atsevišķa no PRO maksas, un tā stipri atšķiras starp pakalpojumu sniedzējiem, tāpēc kalkulators to nepieskaita automātiski — to atzīmē pats.",
           },
           {
             q: "Vai Amazon tiešām bloķē pārdevējus?",
@@ -751,7 +771,7 @@ export const lv = {
         title: "Tiešā pārdošana citās ES valstīs",
         subtitle: "tiešā pārdošana gala lietotājiem (D2C) vai preces eksports pašam",
         roles:
-          "Ja pārdod tieši gala lietotājiem (D2C) citā dalībvalstī, ražotājs EPR izpratnē tur parasti esi tu: reģistrācija, atskaites un maksas (44. un 45. pants) [S4]. Ja pārdod ārvalstu importētājam vai izplatītājam tālākpārdošanai, ražotājs EPR izpratnē parasti ir vietējais uzņēmums, kas iepakojumu pirmo reizi dara pieejamu tirgū, ne obligāti tu. Saskaņā ar pašlaik spēkā esošo PPWR pārrobežu ražotājiem EPR izpratnē jāieceļ pilnvarotais pārstāvis; ES izskata priekšlikumu (Environmental Omnibus) šo prasību uz laiku apturēt noteiktām uzņēmumu grupām, bet tas vēl nav spēkā [S16][S23].",
+          "Ja pārdod tieši gala lietotājiem (D2C) citā dalībvalstī, ražotājs EPR izpratnē tur parasti esi tu: reģistrācija, atskaites un maksas (44. un 45. pants) [S4]. Ja pārdod ārvalstu importētājam vai izplatītājam tālākpārdošanai, ražotājs EPR izpratnē parasti ir vietējais uzņēmums, kas iepakojumu pirmo reizi dara pieejamu tirgū, ne obligāti tu. No 26.12.2026 līdz 01.01.2032 PPWR 45. panta 3. punkta prasība ir apturēta atbilstošiem ES ražotājiem, kas konkrētajā citā dalībvalstī kalendārajā gadā dara pieejamu mazāk par 1 000 kg iepakojuma. Pārējie EPR pienākumi nemainās; pārbaudi valsts kārtību [S24][S23].",
         groups: [
           {
             kind: "action",
@@ -772,14 +792,15 @@ export const lv = {
         "Ja ražo preces ar klienta zīmolu mikrouzņēmumiem Latvijā, pienākums sagatavot atbilstības deklarāciju ir tev (ņem to vērā cenā). Tiem pašiem klientiem Lietuvā vai Igaunijā pienākums paliek viņiem pašiem.",
       ],
       warning:
-        "Svarīgi: izņēmums attiecas tikai uz atbilstības pienākumiem. Vispārēja izņēmuma no EPR (reģistrācija, atskaites, maksas) mikrouzņēmumiem nav — ir tikai vieglāka atskaite zem 10 t gadā [S19].",
+        "Svarīgi: šis izgatavotāja izņēmums attiecas uz atbilstības pienākumiem, nevis atbrīvo no EPR reģistrācijas un maksām. Pastāv atvieglota ziņošana zem 10 t gadā [S19] un atsevišķa pagaidu pārstāvja prasības apturēšana atbilstošiem ES ražotājiem zem 1 000 kg katrā citā dalībvalstī [S24].",
       matrixCol1: "Piegādātājs tajā pašā valstī",
       matrixCol2: "Piegādātājs citā valstī vai ārpus ES",
       matrixRow1: "Pasūtītājs = mikrouzņēmums",
       matrixRow2: "Pasūtītājs = lielāks uzņēmums",
       cellSupplier: "Deklarāciju sagatavo piegādātājs",
       cellOwner: "Deklarāciju sagatavo zīmola īpašnieks",
-      matrixNote: "EPR izņēmuma nav nevienā gadījumā — ir tikai vieglāka atskaite zem 10 t gadā.",
+      matrixNote:
+        "Šī tabula nepiešķir atbrīvojumu no EPR reģistrācijas un maksām; pārstāvja prasības pagaidu apturēšana ir atsevišķs noteikums.",
       matrixAlt:
         "Matrica: tikai tad, ja pasūtītājs ir mikrouzņēmums un piegādātājs ir tajā pašā dalībvalstī, atbilstības pienākumi pāriet piegādātājam; EPR pienākumi paliek vienmēr.",
     },
@@ -814,7 +835,7 @@ export const lv = {
         },
         {
           title: "Seko Omnibus",
-          text: "Environmental Omnibus priekšlikums atrodas ES likumdošanas procesā — tas var mainīt pilnvarotā pārstāvja prasības un mazo uzņēmumu atvieglojumus. Līdz spēkā stāšanās brīdim plāno ar pieņēmumu, ka prasības ir spēkā [S16].",
+          text: "Regula (ES) 2026/2859 jau ir spēkā. Pārbaudi apjomu katrā mērķa valstī atsevišķi un turpini sekot nacionālajai izpildei un citiem Omnibus atvieglojumiem [S24].",
         },
       ],
     },
@@ -892,7 +913,7 @@ export const lv = {
     sources: {
       kicker: "Atsauces",
       title: "Avoti",
-      note: "Primārie avoti (regula, EK vadlīnijas, ZSVR) ir prioritāri; nozares avoti izmantoti faktu trīsstūrošanai — pretrunu gadījumā uzvar primārais avots. Pārbaudīts 2026-08-19.",
+      note: "Primārie avoti (regula, EK vadlīnijas, ZSVR) ir prioritāri; nozares avoti izmantoti faktu trīsstūrošanai — pretrunu gadījumā uzvar primārais avots. Pamatavoti pārbaudīti 2026-08-19; Regula (ES) 2026/2859 pārbaudīta 2026-12-29.",
       checkedAt: "2026-08-19",
       refs: {
         S1: {
@@ -986,6 +1007,10 @@ export const lv = {
         S23: {
           title: "Regula (ES) 2025/40 — pilns teksts (EUR-Lex)",
           url: "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
+        },
+        S24: {
+          title: "Regula (ES) 2026/2859 — pilnvarotā pārstāvja prasības apturēšana",
+          url: "https://eur-lex.europa.eu/eli/reg/2026/2859/oj",
         },
       },
     },

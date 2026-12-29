@@ -3,10 +3,11 @@ import { motion } from "framer-motion";
 import { useMemo, useState } from "react";
 
 import lv from "@/i18n/lv";
-import { countries, MATERIALS, type CountryData, type MaterialKey } from "@/data";
+import { arSuspension, countries, MATERIALS, type CountryData, type MaterialKey } from "@/data";
 import { computeCountryCost, kgPerYearFrom } from "@/lib/fees";
 import { PRESS_SPRING, Press, SectionHead, UnverifiedStamp } from "@/components/primitives";
 import { cn } from "@/lib/utils";
+import { representativeStatus, type RepresentativeContext } from "@/lib/representative";
 
 type Channel = "own" | "marketplace" | "b2b";
 type WhoFirst = "you" | "importer" | "platform";
@@ -160,6 +161,7 @@ function buildPlan(
   channel: Channel,
   who: WhoFirst,
   cls: Classification,
+  arContext: Omit<RepresentativeContext, "destination" | "baseline">,
 ): Plan {
   const tasks: Task[] = [];
   const evidence: string[] = [];
@@ -194,14 +196,28 @@ function buildPlan(
     }
 
     // 2 — authorised representative (Art. 45)
-    if (reg.arRequired === true) {
+    const ar = representativeStatus(
+      arSuspension,
+      { ...arContext, destination: country.code, baseline: reg.arRequired },
+      new Date().toISOString().slice(0, 10),
+    );
+    if (ar !== "domestic") {
       tasks.push({
         key: "ar",
-        label: lv.guide.taskAr,
-        detail: lv.guide.taskArDetail,
-        level: "required",
+        label:
+          ar === "required"
+            ? lv.guide.taskAr
+            : ar === "suspended"
+              ? lv.guide.taskArSuspended
+              : lv.guide.taskArCheck,
+        detail: `${ar === "required" ? lv.guide.taskArDetail : ar === "suspended" ? lv.guide.taskArSuspendedDetail : lv.guide.taskArCheckDetail} ${lv.guide.taskArInputs(arContext.establishment, arContext.annualMarketKg)}`,
+        url:
+          country.code === "DE" && ar === "required" && reg.arProvenance?.sourceUrl
+            ? reg.arProvenance.sourceUrl
+            : arSuspension.sourceUrl,
+        level: ar === "required" ? "required" : ar === "suspended" ? "info" : "conditional",
       });
-      evidence.push(lv.guide.evidenceArMandate);
+      if (ar === "required") evidence.push(lv.guide.evidenceArMandate);
     }
 
     // 3 — PRO contract
@@ -423,6 +439,10 @@ export function ActionGuide() {
   const [audience, setAudience] = useState<Audience>("household");
   const [reuse, setReuse] = useState<Reuse>("single");
   const [copied, setCopied] = useState(false);
+  const [establishment, setEstablishment] = useState("");
+  const [qualifyingRole, setQualifyingRole] = useState(false);
+  // Deliberately separate from the calculator's pooled/estimated weight.
+  const [marketKg, setMarketKg] = useState<Record<string, string>>({});
 
   const applyScenario = (s: Scenario) => {
     setSelected(s.state.selected);
@@ -433,6 +453,9 @@ export function ActionGuide() {
     setLevels(s.state.levels);
     setAudience(s.state.audience);
     setReuse(s.state.reuse);
+    setEstablishment("");
+    setQualifyingRole(false);
+    setMarketKg({});
   };
 
   const toggle = (code: string) =>
@@ -454,8 +477,14 @@ export function ActionGuide() {
     () =>
       countries
         .filter((c) => selected.includes(c.code))
-        .map((c) => buildPlan(c, channel, who, cls)),
-    [selected, channel, who, cls],
+        .map((c) =>
+          buildPlan(c, channel, who, cls, {
+            establishment,
+            qualifyingRole,
+            annualMarketKg: marketKg[c.code] ?? "",
+          }),
+        ),
+    [selected, channel, who, cls, establishment, qualifyingRole, marketKg],
   );
 
   // Deep-link payload for the full calculator.
@@ -755,6 +784,75 @@ export function ActionGuide() {
             </div>
           </div>
         </Press>
+
+        {/* The AR suspension uses actual calendar-year totals in each market,
+            not the illustrative packaging calculation above. */}
+        {who === "you" && selected.length > 0 ? (
+          <Press delay={0.09} className="mt-14 print:hidden">
+            <StepHead
+              label={lv.guide.arStepLabel}
+              title={lv.guide.arStepTitle}
+              hint={lv.guide.arStepHint}
+            />
+            <div className="mt-5 grid gap-5 md:grid-cols-2">
+              <label className="block">
+                <span className="form-label block">{lv.guide.arEstablishment}</span>
+                <select
+                  value={establishment}
+                  onChange={(e) => {
+                    setEstablishment(e.target.value);
+                    setQualifyingRole(false);
+                    setMarketKg({});
+                  }}
+                  className="mt-2 w-full border border-border-strong bg-background p-3 text-sm"
+                >
+                  <option value="">{lv.guide.arUnknown}</option>
+                  {countries.map((c) => (
+                    <option key={c.code} value={c.code}>
+                      {c.name} ({c.code})
+                    </option>
+                  ))}
+                  <option value="outside-eu">{lv.guide.arOutsideEu}</option>
+                </select>
+              </label>
+              <label className="flex items-start gap-2 text-sm leading-relaxed">
+                <input
+                  type="checkbox"
+                  checked={qualifyingRole}
+                  onChange={(e) => setQualifyingRole(e.target.checked)}
+                  className="mt-1"
+                />
+                <span>{lv.guide.arRoleConfirm}</span>
+              </label>
+              {establishment && establishment !== "outside-eu"
+                ? countries
+                    .filter((c) => selected.includes(c.code) && c.code !== establishment)
+                    .map((c) => (
+                      <label key={c.code} className="block border border-border-strong p-3">
+                        <span className="form-label block">{lv.guide.arMarketKg(c.name)}</span>
+                        <input
+                          inputMode="decimal"
+                          value={marketKg[c.code] ?? ""}
+                          onChange={(e) => setMarketKg((m) => ({ ...m, [c.code]: e.target.value }))}
+                          placeholder={lv.guide.arUnknown}
+                          className="data-value mt-2 w-full bg-transparent text-lg outline-none focus:text-primary"
+                        />
+                      </label>
+                    ))
+                : null}
+            </div>
+            <p className="mt-3 text-xs text-muted-foreground">
+              <a
+                href={arSuspension.sourceUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="underline"
+              >
+                {lv.guide.arLawLink}
+              </a>
+            </p>
+          </Press>
+        ) : null}
 
         {/* Result */}
         <Press delay={0.09} className="mt-16">

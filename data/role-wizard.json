@@ -166,8 +166,8 @@
     "ar_warning": {
       "kind": "special",
       "title": "Pilnvarotais pārstāvis (EPR)",
-      "text": "Saskaņā ar pašlaik spēkā esošo PPWR pārrobežu ražotājiem EPR izpratnē jāieceļ pilnvarotais pārstāvis (45. pants). Pašlaik plāno ar pieņēmumu, ka tas ir nepieciešams. ES izskata priekšlikumu (Environmental Omnibus) šo prasību uz laiku apturēt noteiktām uzņēmumu grupām, bet tas vēl nav spēkā. Apstiprini savu ražotāja EPR izpratnē statusu un konkrētās valsts izpildes kārtību.",
-      "refs": ["S16", "S23"]
+      "text": "No 26.12.2026 līdz 01.01.2032 Regula (ES) 2026/2859 aptur PPWR 45. panta 3. punkta prasību atbilstošiem ES ražotājiem (3. panta 1. punkta 15. apakšpunkta c) vai d)), ja katrā citā dalībvalstī kalendārajā gadā tirgū dara pieejamu mazāk par 1 000 kg iepakojuma. Pie 1 000 kg vai vairāk vispārējā apturēšana neattiecas; valstis var paredzēt papildu mikroizņēmumu. Ārpus ES reģistrētiem šī apturēšana neattiecas. Pārbaudi valsts kārtību, tostarp iespējamu iestādes prasību pārkāpumu gadījumā. Reģistrācija, piemērojamās EPR maksas un atskaites paliek spēkā.",
+      "refs": ["S24", "S23"]
     },
     "calculator_link": {
       "kind": "action",

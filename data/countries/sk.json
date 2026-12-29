@@ -14,7 +14,7 @@
     "operator": "Ministry of Environment of the Slovak Republic",
     "arRequiredForForeignSellers": true,
     "registrationCostEur": null,
-    "notes": "Viens reģistrs, septiņas plūsmas; pieteikums iesniedzams pirms produktu laišanas tirgū, elektroniski caur ISOH sistēmu (⚠ precīzs ISOH ieejas URL vēl jāapstiprina). Ārvalstu ražotājiem jāizvirza Slovākijā reģistrēts pilnvarotais pārstāvis."
+    "notes": "Viens reģistrs, septiņas plūsmas; pieteikums iesniedzams pirms produktu laišanas tirgū, elektroniski caur ISOH sistēmu (⚠ precīzs ISOH ieejas URL vēl jāapstiprina). 2026. gada augustā ārvalstu ražotājiem bija norādīta Slovākijā reģistrēta pārstāvja prasība. Pārstāvja apraksts atspoguļo 2026. gada augusta izpēti; no 26.12.2026 Regula (ES) 2026/2859 aptur PPWR 45. panta 3. punkta prasību atbilstošiem ES ražotājiem zem 1 000 kg katrā citā dalībvalstī kalendārajā gadā līdz 01.01.2032. Pārbaudi aktuālo valsts kārtību; pārējie EPR pienākumi saglabājas."
   },
   "pro": {
     "membershipRequired": true,
@@ -41,7 +41,7 @@
     "ecoModulation": ""
   },
   "extraTaxes": [],
-  "notes": "pro.rates left null: ENVI-PAK and NATUR-PACK (the two main OZV / producer-responsibility organisations) set recycling fees (recyklačné poplatky) individually per producer contract; NATUR-PACK notes fees must be non-discriminatory but publishes no public per-material sadzobník. Producers register in RVVV (via ISOH) before placing products on the market and contract an OZV; foreign producers need a Slovakia-based authorised representative.",
+  "notes": "pro.rates left null: ENVI-PAK and NATUR-PACK (the two main OZV / producer-responsibility organisations) set recycling fees (recyklačné poplatky) individually per producer contract; NATUR-PACK notes fees must be non-discriminatory but publishes no public per-material sadzobník. Producers register in RVVV (via ISOH) before placing products on the market and contract an OZV; the August 2026 research indicated a Slovakia-based representative requirement for foreign producers. Authorised representative remarks reflect the August 2026 research; see Regulation (EU) 2026/2859 for the temporary suspension and check the current national procedure.",
   "drs": {
     "active": true,
     "operator": "Správca zálohového systému",

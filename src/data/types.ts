@@ -45,7 +45,7 @@ export interface RegisterLayer {
   numberFormat: string | null;
   /** State/register registration fee in EUR. null = unknown / not published. */
   registrationCostEur: number | null;
-  /** Authorised representative required for foreign sellers without local establishment. null = unverified. */
+  /** General authorised representative requirement for foreign sellers; subject to Regulation (EU) 2026/2859 and national exceptions. null = unverified. */
   arRequired: boolean | null;
   /** Must the register number appear on invoices/commercial docs? */
   numberOnInvoices: boolean | null;

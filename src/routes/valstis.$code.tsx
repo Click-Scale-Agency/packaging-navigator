@@ -2,7 +2,7 @@ import { Link, createFileRoute } from "@tanstack/react-router";
 
 import lv from "@/i18n/lv";
 import { canonicalUrl, socialImageMeta } from "@/lib/seo";
-import { MATERIALS, countryByCode } from "@/data";
+import { arSuspension, MATERIALS, countryByCode } from "@/data";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import {
@@ -119,7 +119,7 @@ function CountryDetail() {
               <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
                 <span>
                   {country.register.arRequired === true
-                    ? lv.detail.yes
+                    ? lv.detail.arConditional
                     : country.register.arRequired === false
                       ? lv.detail.no
                       : lv.countries.unknown}
@@ -136,9 +136,17 @@ function CountryDetail() {
               <FormRow label={lv.detail.deMinimis}>{country.register.deMinimis}</FormRow>
             ) : null}
           </div>
-          {country.register.arRequired === true ? (
+          {country.register.arRequired !== false ? (
             <p className="mt-3 max-w-[70ch] text-xs leading-relaxed text-muted-foreground">
-              {lv.detail.arHint}
+              {lv.detail.arHint}{" "}
+              <a
+                className="underline"
+                href={arSuspension.sourceUrl}
+                target="_blank"
+                rel="noreferrer"
+              >
+                {lv.guide.arLawLink}
+              </a>
             </p>
           ) : null}
         </Press>

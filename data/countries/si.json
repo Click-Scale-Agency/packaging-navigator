@@ -14,7 +14,7 @@
     "operator": "ARSO (Slovenian Environment Agency)",
     "arRequiredForForeignSellers": true,
     "registrationCostEur": null,
-    "notes": "⚠ Precīzs evidenca lapas URL nav apstiprināts (atrodas gov.si). Ārvalstu B2C tālpārdevēji reģistrējas caur vietējo pilnvaroto pārstāvi; vietējos ražotājus parasti iesniedz to PRO. Gada pārskats ARSO līdz 31. martam."
+    "notes": "⚠ Precīzs evidenca lapas URL nav apstiprināts (atrodas gov.si). 2026. gada augustā ārvalstu B2C tālpārdevējiem bija norādīta reģistrācija caur vietējo pārstāvi; vietējos ražotājus parasti iesniedz to PRO. Gada pārskats ARSO līdz 31. martam. Pārstāvja apraksts atspoguļo 2026. gada augusta izpēti; no 26.12.2026 Regula (ES) 2026/2859 aptur PPWR 45. panta 3. punkta prasību atbilstošiem ES ražotājiem zem 1 000 kg katrā citā dalībvalstī kalendārajā gadā līdz 01.01.2032. Pārbaudi aktuālo valsts kārtību; pārējie EPR pienākumi saglabājas."
   },
   "pro": {
     "membershipRequired": true,
@@ -48,7 +48,7 @@
   "thresholds": {
     "deMinimis": "0 kg — nav de-minimis sliekšņa"
   },
-  "notes": "pro.rates left null: Slopak (site fetched live 2026-08-16, /odpadna-embalaza) and other schemes (Interzero, Dinos, Recikel…) price membership by contract with no public per-material tariff table. Slovenia has NO de-minimis threshold — obligations from the first unit. Foreign B2C distance sellers register via a local authorised representative; annual report to ARSO by 31 March.",
+  "notes": "pro.rates left null: Slopak (site fetched live 2026-08-16, /odpadna-embalaza) and other schemes (Interzero, Dinos, Recikel…) price membership by contract with no public per-material tariff table. Slovenia has NO de-minimis threshold — obligations from the first unit. The August 2026 research indicated registration via a local representative for foreign B2C distance sellers; annual report to ARSO by 31 March. Authorised representative remarks reflect the August 2026 research; see Regulation (EU) 2026/2859 for the temporary suspension and check the current national procedure.",
   "drs": {
     "active": false,
     "note": "Plānota; vēl nav palaista."

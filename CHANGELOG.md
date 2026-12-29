@@ -2,6 +2,13 @@
 
 Būtiskās datu un metodoloģijas izmaiņas. Formāts seko [Keep a Changelog](https://keepachangelog.com/) principam; datumi ISO (YYYY-MM-DD).
 
+## [Nepubliskots] — PPWR pilnvarotā pārstāvja prasības apturēšana (2026-12-29)
+
+- Regula (ES) 2026/2859 stājās spēkā 2026-12-26; līdz 2032-01-01 45. panta 3. punkta prasība apturēta atbilstošiem ES ražotājiem zem 1 000 kg iepakojuma katrā citā dalībvalstī kalendārajā gadā. Pārējie EPR pienākumi paliek spēkā.
+- Rīcības vednī atsevišķi norāda uzņēmuma reģistrācijas valsti, ražotāja lomu un faktisko gada svaru katrā tirgū; nezināmi dati vairs nerada beznosacījuma prasību vai atbrīvojumu. Pilnvarojums pierādījumu sarakstā ir tikai apstiprinātam pienākumam.
+- Atjaunota Vācijas valsts karte, regulējuma laika līnija, kalkulatora skaidrojums, BUJ un ražotāju vednis; citu valstu agrākā pārstāvju informācija atzīmēta kā vēsturiska, nevis atkārtoti verificēta. Tarifi nav mainīti.
+- Testēts slieksnis 999/1 000 kg, ārpus ES, nezināms apjoms, loma, atšķirīgi tirgi un spēkā esības datumi.
+
 ## [Nepubliskots] — klienta datu paketes pārstrāde par tehnisko datu veidlapu (2026-08-20)
 
 Dokuments `public/ppwr-klienta-paketes-sablons.md` (+ ģenerētais `.docx`) pārstrādāts pēc juridiskā satura audita. Jaunais nosaukums: **„Iepakojuma tehnisko datu veidlapa klientam”** (apakšvirsraksts „PPWR atbilstības dokumentācijas un EPR aprēķinu datu apkopošanai”). Failu ceļi `public/` nemainās, tāpēc lapas lejupielādes saites automātiski servē jauno versiju.
